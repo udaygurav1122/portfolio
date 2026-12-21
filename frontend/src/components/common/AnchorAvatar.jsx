@@ -4,21 +4,23 @@ import { Pause, Play, RotateCcw, Volume2, VolumeX } from "lucide-react";
 import TiltCard from "../three/TiltCard";
 import { currentExperience } from "../../data/portfolioData";
 
+const base = import.meta.env.BASE_URL;
+
 const INTRO_SEGMENTS = [
   {
-    audio: "/audio/intro-1.mp3",
+    audio: `${base}audio/intro-1.mp3`,
     text: `Hello and welcome! I am Uday Gurav, a Full Stack Developer at NewTechSpot Technology and Electro Services, with around 2 + years of hands-on experience.`,
   },
   {
-    audio: "/audio/intro-2.mp3",
+    audio: `${base}audio/intro-2.mp3`,
     text: "I designed and built a comprehensive School Management System with more than 15 modules, along with an enterprise HRMS platform from the ground up.",
   },
   {
-    audio: "/audio/intro-3.mp3",
+    audio: `${base}audio/intro-3.mp3`,
     text: "I specialize in React.js, Python, Django REST APIs, JWT authentication, and MySQL to turn complex workflows into fast, scalable web applications.",
   },
   {
-    audio: "/audio/intro-4.mp3",
+    audio: `${base}audio/intro-4.mp3`,
     text: "Feel free to explore my live projects, check out my technical skills, or reach out to me on the Contact page.",
   },
 ];

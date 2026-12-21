@@ -19,6 +19,9 @@ function getAutoExperience(startYear, startMonthIndex) {
   };
 }
 
+const base = import.meta.env.BASE_URL;
+const asset = (p) => `${base}${p.replace(/^\//, "")}`;
+
 // Automatically increments every month from Nov 2024
 export const currentExperience = getAutoExperience(2024, 10);
 
@@ -45,8 +48,8 @@ export const personalInfo = {
   linkedin: "https://www.linkedin.com/in/uday-gurav-2ab25a272/",
   facebook: "https://www.facebook.com/",
   instagram: "https://www.instagram.com/cl_me_developer/",
-  heroImage: "/images/uday-profile.jpg",
-  heroImageAlt: "/images/uday-profile-alt.jpg",
+  heroImage: asset("images/uday-profile.jpg"),
+  heroImageAlt: asset("images/uday-profile-alt.jpg"),
 };
 
 export const stats = [
@@ -167,7 +170,7 @@ export const projects = [
     id: 1,
     title: "School Management System",
     category: "Fullstack ERP • React.js + Django + JWT",
-    image: "/images/portfolio/school-management.jpg",
+    image: asset("images/portfolio/school-management.jpg"),
     description:
       "Comprehensive web-based ERP covering 15+ modules across People Management, Academics, Fee & Payroll, Transport, Hostel, Library, Events, and Alumni with Django REST APIs and Axios.",
     tags: ["React.js", "Django", "REST API", "JWT", "Bootstrap"],
@@ -176,7 +179,7 @@ export const projects = [
     id: 2,
     title: "HRMS — Human Resource Management System",
     category: "Fullstack • React.js + Django + JWT",
-    image: "/images/portfolio/hrms-portal.jpg",
+    image: asset("images/portfolio/hrms-portal.jpg"),
     description:
       "Full-featured HR platform automating employee onboarding, daily attendance & leave approvals, salary structure & payslip generation, and protected JWT routes.",
     tags: ["React.js", "Django", "JWT Auth", "Bootstrap", "MySQL"],
@@ -185,7 +188,7 @@ export const projects = [
     id: 3,
     title: "Real-Time Speech to Text App",
     category: "Web App • Live on Vercel",
-    image: "/images/portfolio/speech-to-text.jpg",
+    image: asset("images/portfolio/speech-to-text.jpg"),
     liveUrl: "https://speech-to-text-drab.vercel.app/",
     description:
       "Browser-based speech recognition web application that transcribes spoken audio into clean, editable text in real time with one-click copy and controls.",
@@ -195,7 +198,7 @@ export const projects = [
     id: 4,
     title: "Food Delivery Web Application",
     category: "Frontend • Live on GitHub Pages",
-    image: "/images/portfolio/food-delivery.jpg",
+    image: asset("images/portfolio/food-delivery.jpg"),
     liveUrl: "https://udaygurav1122.github.io/food-delievey/",
     description:
       "Interactive food ordering and delivery web application with responsive menu browsing, cart workflow, and clean modern UI.",
@@ -205,7 +208,7 @@ export const projects = [
     id: 5,
     title: "NewTechSpot Company Website",
     category: "Corporate Web • React.js + Vite + Bootstrap",
-    image: "/images/portfolio/newtechspot.jpg",
+    image: asset("images/portfolio/newtechspot.jpg"),
     liveUrl: "https://newtechspot.in/",
     description:
       "Responsive multi-page company website for NewTechSpot Technology and Electro Services featuring About, Services, Careers, Contact Us, Google Maps, and CSS animations.",
@@ -215,7 +218,7 @@ export const projects = [
     id: 6,
     title: "Shakthi Tools & Engineering Website",
     category: "Corporate Web • React.js + Bootstrap",
-    image: "/images/portfolio/shakthi-tools.jpg",
+    image: asset("images/portfolio/shakthi-tools.jpg"),
     liveUrl: "https://shakthitools.com/",
     description:
       "Official corporate website for a precision tooling and cutting tools manufacturer with dynamic product listings, service sections, and contact forms.",
@@ -225,7 +228,7 @@ export const projects = [
     id: 7,
     title: "Gamyatha Marketing Services Website",
     category: "Corporate Web • React.js + Bootstrap",
-    image: "/images/portfolio/gamyatha-marketing.jpg",
+    image: asset("images/portfolio/gamyatha-marketing.jpg"),
     liveUrl: "https://gamyatha.com/",
     description:
       "Official multi-page website showcasing high-performance tungsten carbide cutting tools, wear parts, and grinding wheels with optimized load performance.",
